@@ -6,8 +6,6 @@ ProjectFolder
   * Assets
     * textures
       * xyz.png
-    * scripts
-      * xyz.<havn't decided on a scripting language lol>
   * objectName.json
     * name
     * id
