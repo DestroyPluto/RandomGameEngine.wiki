@@ -13,8 +13,8 @@ ProjectFolder
     * behaviourScriptPath
 * scenes
   * scene_name.json
-    * <list of game objects>
-    * <list of UI objects>
+    * \<list of game objects>
+    * \<list of UI objects>
     * <valid scenes it can change to?>
 
 ### Json
